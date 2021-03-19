@@ -1,8 +1,10 @@
 cara menjalankan server di laravel:
-- php artisan serve
+
+`php artisan serve`
 
 cara membuat file baru di laravel:
-- composer create-project --prefer-dist laravel/laravel namafolder
+
+`composer create-project --prefer-dist laravel/laravel namafolder`
 
 cara membuat controller di laravel:
 
